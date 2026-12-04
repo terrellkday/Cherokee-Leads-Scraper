@@ -1,13 +1,13 @@
 {
-  "fetched_at": "2026-12-03T07:05:15.445764-05:00",
+  "fetched_at": "2026-12-04T07:06:11.374643-05:00",
   "source": "Cherokee County GA Public Records",
   "date_range": {
-    "start": "2026-11-30",
-    "end": "2026-12-03"
+    "start": "2026-12-01",
+    "end": "2026-12-04"
   },
   "run_window": {
-    "start": "2026-11-30",
-    "end": "2026-12-03"
+    "start": "2026-12-01",
+    "end": "2026-12-04"
   },
   "archive_range": {
     "start": "2026-10-02",
@@ -432,7 +432,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -474,7 +474,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -516,7 +516,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -558,7 +558,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -600,7 +600,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
@@ -684,7 +684,7 @@
       "status": "active",
       "match_confidence": 0.0,
       "match_method": "none",
-      "last_verified": "2026-12-03",
+      "last_verified": "2026-12-04",
       "flags": [
         "Pre-foreclosure",
         "New this week"
